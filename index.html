@@ -898,7 +898,7 @@ footer a:hover{color:var(--gold);}
 
 <!-- URGENCY BAR -->
 <div class="urgency-bar">
-  🚨 NEET UG 2026 Reexam &nbsp;·&nbsp; <span>June 21, 2026</span> &nbsp;·&nbsp; Only <span id="days-left">30</span> days left
+  🚨 NEET UG 2026 Reexam &nbsp;·&nbsp; <span>June 21, 2026</span>
 </div>
 
 <!-- NAV -->
@@ -1394,8 +1394,6 @@ footer a:hover{color:var(--gold);}
     flip('cd-hours',String(h).padStart(2,'0'));
     flip('cd-mins',String(m).padStart(2,'0'));
     flip('cd-secs',String(s).padStart(2,'0'));
-    const dl=document.getElementById('days-left');
-    if(dl) dl.textContent=d;
   }
   tick(); setInterval(tick,1000);
 })();
