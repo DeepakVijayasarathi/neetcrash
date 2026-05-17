@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET UG 2026 Reexam Sprint — B2P Teachers | June 21 Deadline</title>
+<meta name="description" content="30 days. One shot. NEET UG 2026 Reexam is June 21. B2P Teachers' Sprint Course gives your child the best chance. Enroll now at ₹3,999.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ═══════════════════════════════════════
+   ROOT TOKENS
+═══════════════════════════════════════ */
+:root{
+  --navy:    #04091A;
+  --navy2:   #070F25;
+  --navy3:   #050C1E;
+  --red:     #E02020;
+  --red2:    #C01818;
+  --red-glow:rgba(224,32,32,0.5);
+  --orange:  #F07A1A;
+  --gold:    #F5C130;
+  --gold2:   #FFAA00;
+  --green:   #16A34A;
+  --white:   #FFFFFF;
+  --gray:    #94A3B8;
+  --border:  rgba(255,255,255,0.07);
+  --glass:   rgba(255,255,255,0.03);
+  --glass2:  rgba(255,255,255,0.06);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--navy);
+  color:var(--white);
+  overflow-x:hidden;
+}
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:var(--navy);}
+::-webkit-scrollbar-thumb{background:var(--red);border-radius:2px;}
+
+/* ═══════════════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════════════ */
+[data-anim]{
+  opacity:0;
+  transform:translateY(28px);
+  transition:opacity .6s ease, transform .6s ease;
+}
+[data-anim].visible{opacity:1;transform:translateY(0);}
+[data-anim-delay="1"]{transition-delay:.1s;}
+[data-anim-delay="2"]{transition-delay:.18s;}
+[data-anim-delay="3"]{transition-delay:.26s;}
+[data-anim-delay="4"]{transition-delay:.34s;}
+[data-anim-delay="5"]{transition-delay:.42s;}
+[data-anim-delay="6"]{transition-delay:.5s;}
+
+/* ═══════════════════════════════════════
+   URGENCY BAR
+═══════════════════════════════════════ */
+.urgency-bar{
+  background:linear-gradient(90deg,#A01010,var(--red),#FF4D4D,var(--red),#A01010);
+  background-size:300% 100%;
+  animation:bar-slide 6s linear infinite;
+  text-align:center;padding:10px 16px;
+  font-family:'Outfit',sans-serif;font-weight:700;font-size:13px;color:white;
+  letter-spacing:0.4px;position:relative;overflow:hidden;
+}
+.urgency-bar::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,0.08) 50%,transparent 100%);
+  animation:shimmer 2.5s ease-in-out infinite;
+}
+.urgency-bar span{color:var(--gold);}
+@keyframes bar-slide{0%{background-position:0% 50%;}100%{background-position:300% 50%;}}
+@keyframes shimmer{0%{transform:translateX(-100%);}100%{transform:translateX(100%);}}
+
+/* ═══════════════════════════════════════
+   NAV
+═══════════════════════════════════════ */
+.nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(4,9,26,0.97);
+  backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+  height:68px;padding:0 28px;
+  display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 4px 24px rgba(0,0,0,0.4);
+  position:sticky;
+}
+/* animated red→gold gradient line at bottom of nav */
+.nav::after{
+  content:'';
+  position:absolute;bottom:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--red),var(--orange),var(--gold),var(--orange),var(--red));
+  background-size:300% 100%;
+  animation:nav-line 4s linear infinite;
+}
+@keyframes nav-line{0%{background-position:0% 50%;}100%{background-position:300% 50%;}}
+.logo-row{display:flex;align-items:center;gap:12px;}
+.logo-mark{
+  height:56px;width:auto;
+  display:block;object-fit:contain;
+  background:#ffffff;
+  border-radius:12px;
+  padding:6px 12px;
+  border:none;
+  box-shadow:0 2px 16px rgba(0,0,0,0.3);
+  transition:transform .2s,box-shadow .2s;
+}
+.logo-mark:hover{transform:scale(1.05);box-shadow:0 4px 22px rgba(0,0,0,0.4);}
+.logo-name{
+  display:flex;flex-direction:column;line-height:1.2;
+}
+.logo-name-main{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:16px;color:white;letter-spacing:-0.2px;
+}
+.logo-name-sub{
+  font-size:10px;color:rgba(255,255,255,0.4);
+  font-weight:500;letter-spacing:0.5px;text-transform:uppercase;
+}
+.nav-cta{
+  background:linear-gradient(135deg,var(--red),#AA1010);
+  color:white;border:none;
+  font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:13px;padding:10px 22px;border-radius:9px;
+  cursor:pointer;text-decoration:none;
+  transition:all .2s;white-space:nowrap;
+  box-shadow:0 4px 18px rgba(224,32,32,0.45);
+  position:relative;overflow:hidden;
+}
+.nav-cta::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,255,255,0.12),transparent);border-radius:9px;}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(224,32,32,0.65);}
+
+/* ═══════════════════════════════════════
+   HERO
+═══════════════════════════════════════ */
+.hero{
+  background:var(--navy);
+  padding:60px 20px 56px;
+  text-align:center;
+  position:relative;overflow:hidden;
+  min-height:85vh;display:flex;flex-direction:column;justify-content:center;
+}
+#hero-canvas{
+  position:absolute;inset:0;width:100%;height:100%;
+  pointer-events:none;opacity:0.7;
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.022) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,0.022) 1px,transparent 1px);
+  background-size:48px 48px;
+  pointer-events:none;
+  mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 0%,transparent 100%);
+}
+.hero-glow-main{
+  position:absolute;
+  width:900px;height:900px;
+  background:radial-gradient(circle,rgba(224,32,32,0.14) 0%,rgba(180,20,20,0.04) 45%,transparent 70%);
+  top:-200px;left:50%;transform:translateX(-50%);
+  pointer-events:none;
+  animation:pulse-glow 4s ease-in-out infinite;
+}
+.hero-glow-gold{
+  position:absolute;
+  width:500px;height:500px;
+  background:radial-gradient(circle,rgba(245,193,48,0.07) 0%,transparent 65%);
+  bottom:-120px;right:-80px;
+  pointer-events:none;
+}
+.hero-glow-blue{
+  position:absolute;
+  width:400px;height:400px;
+  background:radial-gradient(circle,rgba(56,100,255,0.05) 0%,transparent 65%);
+  bottom:-80px;left:-80px;
+  pointer-events:none;
+}
+@keyframes pulse-glow{0%,100%{transform:translateX(-50%) scale(1);}50%{transform:translateX(-50%) scale(1.06);}}
+.hero-inner{position:relative;z-index:2;max-width:760px;margin:0 auto;width:100%;}
+
+/* EXAM BADGE */
+.exam-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(224,32,32,0.1);
+  border:1px solid rgba(224,32,32,0.3);
+  color:#FCA5A5;
+  font-size:11px;font-weight:600;
+  padding:6px 18px;border-radius:100px;
+  letter-spacing:1px;text-transform:uppercase;
+  margin-bottom:24px;
+  backdrop-filter:blur(10px);
+  box-shadow:0 0 20px rgba(224,32,32,0.15);
+}
+.badge-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--red);
+  animation:blink 1.2s ease-in-out infinite;
+  box-shadow:0 0 8px rgba(224,32,32,0.9);
+  flex-shrink:0;
+}
+@keyframes blink{
+  0%,100%{opacity:1;box-shadow:0 0 8px rgba(224,32,32,0.9),0 0 0 3px rgba(224,32,32,0.2);}
+  50%{opacity:0.2;box-shadow:none;}
+}
+
+.hero h1{
+  font-family:'Outfit',sans-serif;font-weight:900;
+  font-size:clamp(36px,8vw,72px);
+  line-height:1.04;margin-bottom:20px;
+  letter-spacing:-1px;
+}
+.hero h1 .line1{color:rgba(255,255,255,0.95);}
+.hero h1 .red{
+  color:var(--red);
+  text-shadow:0 0 60px rgba(224,32,32,0.5),0 0 20px rgba(224,32,32,0.3);
+}
+.hero h1 .gold{
+  background:linear-gradient(135deg,#FFD54F,#F5C130,#FFAA00,#F5C130);
+  background-size:200% auto;
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  animation:gold-shift 4s ease-in-out infinite alternate;
+}
+@keyframes gold-shift{0%{background-position:0% 50%;}100%{background-position:100% 50%;}}
+
+.hero-sub{
+  font-size:clamp(14px,2vw,17px);
+  color:rgba(255,255,255,0.5);
+  max-width:500px;margin:0 auto 34px;
+  line-height:1.8;font-weight:400;
+}
+
+/* COUNTDOWN BLOCKS */
+.countdown-wrap{
+  display:inline-flex;gap:12px;
+  margin-bottom:36px;
+  flex-wrap:nowrap;
+  justify-content:center;
+}
+.cd-block{
+  text-align:center;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:14px;padding:14px 20px;
+  min-width:72px;
+  position:relative;overflow:hidden;
+  backdrop-filter:blur(12px);
+  transition:border-color .3s;
+}
+.cd-block:hover{border-color:rgba(245,193,48,0.3);}
+.cd-block::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(245,193,48,0.4),transparent);
+}
+.cd-num{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:clamp(26px,5.5vw,38px);
+  color:var(--gold);display:block;
+  line-height:1;
+  text-shadow:0 0 30px rgba(245,193,48,0.5);
+  transition:transform .15s;
+}
+.cd-num.flip{animation:cd-flip .15s ease-in-out;}
+@keyframes cd-flip{0%{transform:translateY(-4px);opacity:0.3;}100%{transform:translateY(0);opacity:1;}}
+.cd-lbl{font-size:9px;color:var(--gray);text-transform:uppercase;letter-spacing:1.5px;margin-top:5px;display:block;}
+.cd-colon{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:26px;color:rgba(224,32,32,0.5);
+  align-self:center;margin-top:-10px;
+  animation:colon-blink 1s ease-in-out infinite;
+}
+@keyframes colon-blink{0%,49%{opacity:1;}50%,100%{opacity:0.2;}}
+
+/* HERO CTA */
+.hero-cta-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;}
+.btn-hero{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(135deg,#E02020,#AA1010);
+  color:white;border:none;
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:clamp(15px,2.5vw,19px);
+  padding:19px 48px;border-radius:15px;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 8px 40px rgba(224,32,32,0.5),0 1px 0 rgba(255,100,100,0.3) inset;
+  transition:all .25s;letter-spacing:0.3px;
+  position:relative;overflow:hidden;
+}
+.btn-hero::before{
+  content:'';position:absolute;
+  top:0;left:-100%;width:100%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,0.12),transparent);
+  transition:left .4s ease;
+}
+.btn-hero:hover::before{left:100%;}
+.btn-hero:hover{transform:translateY(-3px);box-shadow:0 16px 56px rgba(224,32,32,0.6);}
+.btn-hero .arr{font-size:20px;transition:transform .25s;}
+.btn-hero:hover .arr{transform:translateX(5px);}
+
+/* ripple */
+.btn-hero .ripple{
+  position:absolute;border-radius:50%;
+  background:rgba(255,255,255,0.25);
+  transform:scale(0);animation:ripple-out .5s linear;
+  pointer-events:none;
+}
+@keyframes ripple-out{to{transform:scale(4);opacity:0;}}
+
+.hero-price-tag{font-size:14px;color:rgba(255,255,255,0.4);}
+.hero-price-tag strong{color:var(--gold);font-family:'Outfit',sans-serif;font-size:17px;}
+.hero-price-tag s{color:rgba(255,255,255,0.22);}
+
+/* HERO PROOF ROW */
+.hero-proof{
+  display:flex;justify-content:center;gap:20px;
+  flex-wrap:wrap;margin-top:32px;padding:0 8px;
+}
+.proof-item{
+  display:flex;align-items:center;gap:6px;
+  font-size:12px;color:rgba(255,255,255,0.38);
+  white-space:nowrap;
+}
+.pdot{width:5px;height:5px;border-radius:50%;background:var(--green);flex-shrink:0;box-shadow:0 0 5px rgba(22,163,74,0.7);}
+
+/* WAVE */
+.hero-wave{display:block;width:100%;line-height:0;margin-bottom:-2px;}
+
+/* ═══════════════════════════════════════
+   STATS STRIP
+═══════════════════════════════════════ */
+.stats-strip{
+  background:linear-gradient(135deg,var(--navy2),#0A1530);
+  padding:28px 20px;
+  border-bottom:1px solid var(--border);
+  position:relative;overflow:hidden;
+}
+.stats-strip::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(245,193,48,0.3),transparent);
+}
+.stats-grid{
+  display:flex;justify-content:center;
+  flex-wrap:wrap;gap:0;
+  max-width:820px;margin:0 auto;
+}
+.stat-item{
+  text-align:center;flex:1;min-width:130px;
+  padding:14px 16px;
+  border-right:1px solid var(--border);
+  transition:background .2s;
+}
+.stat-item:last-child{border-right:none;}
+.stat-item:hover{background:rgba(255,255,255,0.03);}
+.stat-num{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:clamp(22px,4vw,30px);
+  color:var(--gold);display:block;line-height:1;
+  text-shadow:0 0 20px rgba(245,193,48,0.35);
+}
+.stat-lbl{font-size:11px;color:var(--gray);margin-top:5px;display:block;letter-spacing:0.3px;}
+
+/* ═══════════════════════════════════════
+   SECTION LABELS
+═══════════════════════════════════════ */
+.s-eyebrow{
+  text-align:center;
+  font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:11px;color:var(--red);
+  text-transform:uppercase;letter-spacing:3px;margin-bottom:10px;
+}
+.s-title{
+  text-align:center;
+  font-family:'Outfit',sans-serif;font-weight:900;
+  font-size:clamp(24px,4vw,38px);color:white;
+  line-height:1.12;margin-bottom:10px;letter-spacing:-0.5px;
+}
+.s-desc{
+  text-align:center;font-size:15px;color:var(--gray);
+  max-width:480px;margin:0 auto 44px;line-height:1.75;
+}
+
+/* ═══════════════════════════════════════
+   WHAT YOU GET
+═══════════════════════════════════════ */
+.what-section{
+  background:linear-gradient(180deg,var(--navy2) 0%,#071428 100%);
+  padding:72px 20px;
+}
+.what-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;max-width:980px;margin:0 auto 48px;
+}
+.what-card{
+  background:var(--glass);
+  border-radius:18px;padding:26px 22px;
+  transition:transform .25s,box-shadow .25s;
+  position:relative;overflow:hidden;
+  /* gradient border via box-shadow */
+  box-shadow:0 0 0 1px rgba(255,255,255,0.08);
+}
+.what-card::after{
+  content:'';position:absolute;inset:0;border-radius:18px;
+  background:linear-gradient(135deg,rgba(255,255,255,0.06) 0%,transparent 60%);
+  pointer-events:none;
+}
+.what-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 0 0 1px rgba(224,32,32,0.3),0 16px 40px rgba(0,0,0,0.4),0 0 30px rgba(224,32,32,0.08);
+}
+.what-icon-wrap{
+  width:48px;height:48px;border-radius:14px;
+  background:linear-gradient(135deg,rgba(224,32,32,0.2),rgba(224,32,32,0.05));
+  border:1px solid rgba(224,32,32,0.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  transition:background .25s,box-shadow .25s;
+}
+.what-card:hover .what-icon-wrap{
+  background:linear-gradient(135deg,rgba(224,32,32,0.3),rgba(224,32,32,0.1));
+  box-shadow:0 0 16px rgba(224,32,32,0.25);
+}
+.what-title{
+  font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:15px;color:white;margin-bottom:8px;
+}
+.what-text{font-size:13px;color:var(--gray);line-height:1.7;}
+
+/* SUBJECT CHIPS */
+.subj-label{
+  text-align:center;font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:11px;color:var(--gray);text-transform:uppercase;
+  letter-spacing:2px;margin-bottom:18px;
+}
+.subject-wrap{
+  max-width:720px;margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:center;
+}
+.subj-chip{
+  display:flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:10px;padding:10px 16px;
+  font-size:13px;font-weight:500;color:rgba(255,255,255,0.75);
+  transition:all .2s;cursor:default;
+}
+.subj-chip:hover{
+  background:rgba(224,32,32,0.08);
+  border-color:rgba(224,32,32,0.25);
+  color:white;
+  transform:translateY(-2px);
+}
+.subj-chip .dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--red);flex-shrink:0;
+  box-shadow:0 0 6px rgba(224,32,32,0.7);
+}
+
+/* ═══════════════════════════════════════
+   TIMELINE
+═══════════════════════════════════════ */
+.timeline-section{
+  background:linear-gradient(180deg,var(--navy3) 0%,var(--navy) 100%);
+  padding:72px 20px;
+}
+.timeline-wrap{max-width:600px;margin:44px auto 0;}
+.tl-step{
+  display:flex;gap:20px;align-items:flex-start;
+  margin-bottom:28px;position:relative;
+  opacity:0;transform:translateX(-20px);
+  transition:opacity .5s ease,transform .5s ease;
+}
+.tl-step.visible{opacity:1;transform:translateX(0);}
+.tl-step:not(:last-child)::after{
+  content:'';position:absolute;
+  left:17px;top:40px;
+  width:2px;height:calc(100% + 8px);
+  background:linear-gradient(to bottom,rgba(224,32,32,0.45),rgba(224,32,32,0.03));
+}
+.tl-num{
+  width:36px;height:36px;border-radius:50%;
+  background:linear-gradient(135deg,#E02020,#8B0000);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:14px;color:white;flex-shrink:0;z-index:1;
+  box-shadow:0 4px 18px rgba(224,32,32,0.55),0 0 0 3px rgba(224,32,32,0.12);
+}
+.tl-body{flex:1;}
+.tl-title{
+  font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:15px;color:white;margin-bottom:5px;
+}
+.tl-desc{font-size:13px;color:var(--gray);line-height:1.68;}
+.tl-week{
+  display:inline-block;font-size:10px;font-weight:700;
+  background:rgba(245,193,48,0.1);color:var(--gold);
+  padding:3px 10px;border-radius:6px;margin-bottom:7px;
+  letter-spacing:0.5px;text-transform:uppercase;
+  border:1px solid rgba(245,193,48,0.18);
+}
+
+/* ═══════════════════════════════════════
+   PRICING
+═══════════════════════════════════════ */
+.pricing-section{
+  background:linear-gradient(180deg,var(--navy2),#05102A);
+  padding:72px 20px;
+  position:relative;overflow:hidden;
+}
+.pricing-section::before{
+  content:'';position:absolute;
+  width:800px;height:800px;
+  background:radial-gradient(circle,rgba(245,193,48,0.04) 0%,transparent 60%);
+  top:-200px;right:-200px;pointer-events:none;
+}
+.price-card-wrap{max-width:440px;margin:44px auto 0;position:relative;z-index:1;}
+
+/* animated gradient border on the card container */
+.price-card-border{
+  border-radius:24px;padding:2px;
+  background:linear-gradient(135deg,#E02020,#F07A1A,#F5C130,#E02020);
+  background-size:300% 300%;
+  animation:border-spin 4s linear infinite;
+  box-shadow:0 24px 80px rgba(0,0,0,0.6),0 0 40px rgba(224,32,32,0.2);
+}
+@keyframes border-spin{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+
+.price-card{
+  background:white;border-radius:22px;
+  padding:32px 28px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.pc-chip{
+  display:inline-block;
+  background:#FEF2F2;color:var(--red);
+  font-size:11px;font-weight:700;
+  padding:5px 14px;border-radius:100px;
+  text-transform:uppercase;letter-spacing:1px;
+  margin-bottom:14px;
+}
+.pc-name{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:21px;color:#050E1F;margin-bottom:4px;
+}
+.pc-tagline{font-size:12px;color:#94A3B8;margin-bottom:22px;}
+.pc-price-wrap{margin-bottom:6px;}
+.pc-amount{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:52px;color:var(--red);line-height:1;
+}
+.pc-currency{font-size:24px;vertical-align:super;color:var(--red);}
+.pc-old{font-size:15px;color:#CBD5E1;text-decoration:line-through;display:block;margin-top:4px;}
+.pc-save{
+  display:inline-block;background:#DCFCE7;color:var(--green);
+  font-size:13px;font-weight:700;padding:5px 14px;
+  border-radius:8px;margin-bottom:20px;
+}
+.pc-divider{border:none;border-top:1px solid #E5E7EB;margin:18px 0;}
+.pc-features{list-style:none;text-align:left;margin-bottom:22px;}
+.pc-feat{
+  font-size:13.5px;color:#374151;
+  padding:7px 0;display:flex;align-items:flex-start;gap:10px;
+  border-bottom:1px solid #F3F4F6;line-height:1.45;
+}
+.pc-feat:last-child{border-bottom:none;}
+.pc-feat::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0;margin-top:2px;}
+.pc-urgency{
+  background:#FEF2F2;border:1px solid #FECACA;
+  border-radius:9px;padding:10px 14px;
+  font-size:13px;color:var(--red);font-weight:600;
+  margin-bottom:18px;
+}
+.btn-enroll{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;padding:17px;
+  background:linear-gradient(135deg,var(--red),#AA1010);
+  color:white;border:none;
+  border-radius:12px;font-family:'Outfit',sans-serif;
+  font-weight:800;font-size:16px;cursor:pointer;
+  text-decoration:none;text-transform:uppercase;letter-spacing:0.5px;
+  box-shadow:0 6px 24px rgba(224,32,32,0.45);
+  transition:all .25s;position:relative;overflow:hidden;
+}
+.btn-enroll::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,255,255,0.12),transparent);}
+.btn-enroll:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(224,32,32,0.6);}
+.pc-note{font-size:11px;color:#94A3B8;margin-top:10px;}
+
+/* WA PAY */
+.wa-pay{
+  max-width:440px;margin:14px auto 0;
+  display:flex;align-items:center;gap:12px;
+  background:rgba(37,211,102,0.06);
+  border:1px solid rgba(37,211,102,0.18);
+  border-radius:14px;padding:14px 18px;
+  text-decoration:none;transition:all .2s;
+}
+.wa-pay:hover{background:rgba(37,211,102,0.13);border-color:rgba(37,211,102,0.35);transform:translateY(-2px);}
+.wa-circle{width:40px;height:40px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;box-shadow:0 4px 14px rgba(37,211,102,0.45);}
+.wa-pay-title{font-family:'Outfit',sans-serif;font-weight:700;font-size:14px;color:white;}
+.wa-pay-sub{font-size:12px;color:rgba(255,255,255,0.38);}
+.wa-arr{margin-left:auto;color:rgba(255,255,255,0.28);font-size:18px;transition:transform .2s;}
+.wa-pay:hover .wa-arr{transform:translateX(4px);}
+
+/* ═══════════════════════════════════════
+   TESTIMONIALS
+═══════════════════════════════════════ */
+.testi-section{
+  background:linear-gradient(180deg,var(--navy) 0%,var(--navy3) 100%);
+  padding:72px 20px;
+}
+.testi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;max-width:920px;margin:40px auto 0;
+}
+.testi-card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:18px;padding:26px 22px;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.testi-card::before{
+  content:'❝';position:absolute;top:14px;right:20px;
+  font-size:52px;color:rgba(245,193,48,0.06);
+  font-family:serif;line-height:1;
+}
+.testi-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(245,193,48,0.2);
+  box-shadow:0 12px 40px rgba(0,0,0,0.35),0 0 0 1px rgba(245,193,48,0.1);
+}
+.t-stars{color:var(--gold);font-size:14px;margin-bottom:12px;letter-spacing:3px;}
+.t-text{font-size:13px;color:rgba(255,255,255,0.68);line-height:1.78;margin-bottom:18px;font-style:italic;}
+.t-author{display:flex;align-items:center;gap:10px;}
+.t-avatar{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,#E02020,#6B0000);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Outfit',sans-serif;font-weight:800;font-size:12px;color:white;flex-shrink:0;
+  box-shadow:0 4px 12px rgba(224,32,32,0.4);
+}
+.t-name{font-family:'Outfit',sans-serif;font-weight:700;font-size:13px;color:white;}
+.t-role{font-size:11px;color:var(--gray);}
+
+/* ═══════════════════════════════════════
+   FAQ
+═══════════════════════════════════════ */
+.faq-section{
+  background:linear-gradient(180deg,var(--navy3) 0%,var(--navy2) 100%);
+  padding:72px 20px;
+}
+.faq-wrap{max-width:660px;margin:40px auto 0;}
+.faq-item{
+  border:1px solid var(--border);
+  border-radius:14px;margin-bottom:8px;overflow:hidden;
+  background:var(--glass);
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq-item.open{
+  border-color:rgba(224,32,32,0.28);
+  box-shadow:0 4px 20px rgba(224,32,32,0.08);
+}
+.faq-q{
+  padding:16px 20px;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:14px;color:white;
+  user-select:none;transition:background .15s;gap:14px;
+}
+.faq-q:hover{background:rgba(255,255,255,0.04);}
+.faq-arrow{
+  width:28px;height:28px;border-radius:50%;
+  background:rgba(255,255,255,0.06);
+  display:flex;align-items:center;justify-content:center;
+  transition:all .25s;flex-shrink:0;font-size:12px;color:var(--gray);
+}
+.faq-item.open .faq-arrow{background:rgba(224,32,32,0.15);color:var(--red);transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .35s cubic-bezier(0.4,0,0.2,1),padding .2s;
+  font-size:13px;color:var(--gray);line-height:1.75;
+  border-top:0 solid var(--border);
+}
+.faq-item.open .faq-a{
+  max-height:200px;
+  padding:14px 20px 16px;
+  border-top-width:1px;
+}
+
+/* ═══════════════════════════════════════
+   FINAL CTA
+═══════════════════════════════════════ */
+.final-section{
+  background:linear-gradient(135deg,#900E0E 0%,#C01212 40%,#E02020 70%,#CC1515 100%);
+  padding:72px 20px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.final-section::before{
+  content:'';position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);
+  background-size:44px 44px;
+  pointer-events:none;
+}
+.final-orb{
+  position:absolute;
+  width:700px;height:700px;
+  background:radial-gradient(circle,rgba(255,200,0,0.1) 0%,transparent 60%);
+  top:-200px;right:-200px;pointer-events:none;
+}
+.final-inner{position:relative;z-index:2;}
+.final-section h2{
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:clamp(26px,5vw,46px);color:white;
+  margin-bottom:14px;line-height:1.13;letter-spacing:-0.3px;
+}
+.final-section p{
+  font-size:16px;color:rgba(255,255,255,0.75);
+  max-width:440px;margin:0 auto 34px;line-height:1.72;
+}
+.final-btns{
+  display:flex;gap:12px;justify-content:center;flex-wrap:wrap;
+}
+.btn-final-white{
+  display:inline-flex;align-items:center;gap:8px;
+  background:white;color:var(--red);border:none;
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:16px;padding:18px 38px;border-radius:13px;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 8px 30px rgba(0,0,0,0.35);
+  transition:all .25s;position:relative;overflow:hidden;
+}
+.btn-final-white::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(224,32,32,0.06),transparent);transition:left .35s;}
+.btn-final-white:hover::before{left:100%;}
+.btn-final-white:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(0,0,0,0.45);}
+.btn-final-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,0.08);color:white;
+  border:2px solid rgba(255,255,255,0.3);
+  font-family:'Outfit',sans-serif;font-weight:700;
+  font-size:15px;padding:16px 30px;border-radius:13px;
+  cursor:pointer;text-decoration:none;transition:all .25s;
+  backdrop-filter:blur(8px);
+}
+.btn-final-outline:hover{background:rgba(255,255,255,0.18);border-color:rgba(255,255,255,0.5);}
+
+/* FOOTER */
+footer{
+  background:#020810;padding:24px 20px;text-align:center;
+  border-top:1px solid rgba(255,255,255,0.05);
+}
+footer p{font-size:12px;color:rgba(255,255,255,0.2);}
+footer a{color:var(--orange);text-decoration:none;transition:color .2s;}
+footer a:hover{color:var(--gold);}
+
+/* WA FLOAT */
+.wa-float{
+  position:fixed;bottom:90px;right:18px;z-index:300;
+  width:56px;height:56px;background:#25D366;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  text-decoration:none;
+  box-shadow:0 6px 24px rgba(37,211,102,0.6);
+  transition:transform .2s,box-shadow .2s;
+}
+.wa-float i{font-size:30px;color:white;line-height:1;}
+.wa-float:hover{transform:scale(1.12);box-shadow:0 8px 32px rgba(37,211,102,0.7);}
+.wa-circle i{font-size:20px;color:white;line-height:1;}
+
+/* ═══════════════════════════════════════
+   MOBILE STICKY BAR
+═══════════════════════════════════════ */
+.mobile-bar{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;z-index:250;
+  background:rgba(4,9,26,0.97);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-top:1px solid rgba(224,32,32,0.25);
+  padding:12px 16px;
+  align-items:center;gap:12px;
+  transition:opacity .3s,transform .3s;
+}
+.mobile-bar.hidden{opacity:0;transform:translateY(100%);pointer-events:none;}
+.mobile-bar-price{display:flex;flex-direction:column;line-height:1.2;}
+.mobile-bar-price strong{font-family:'Outfit',sans-serif;font-weight:800;font-size:18px;color:var(--gold);}
+.mobile-bar-price span{font-size:11px;color:rgba(255,255,255,0.35);}
+.mobile-bar-btn{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+  background:linear-gradient(135deg,var(--red),#AA1010);
+  color:white;border:none;
+  font-family:'Outfit',sans-serif;font-weight:800;
+  font-size:15px;padding:14px 20px;border-radius:11px;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 4px 20px rgba(224,32,32,0.5);
+  white-space:nowrap;
+  position:relative;
+}
+/* pulsing ring on mobile enroll button */
+.mobile-bar-btn::after{
+  content:'';
+  position:absolute;inset:-3px;
+  border-radius:14px;
+  border:2px solid rgba(224,32,32,0.6);
+  animation:btn-pulse 2s ease-out infinite;
+  pointer-events:none;
+}
+@keyframes btn-pulse{
+  0%{transform:scale(1);opacity:0.8;}
+  70%{transform:scale(1.06);opacity:0;}
+  100%{transform:scale(1.06);opacity:0;}
+}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+@media(max-width:768px){
+  .hero{min-height:auto;padding:50px 20px 44px;}
+  .what-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+  .testi-grid{grid-template-columns:1fr;}
+  .stats-grid{gap:0;}
+  .stat-item{min-width:100px;padding:10px 12px;}
+}
+
+@media(max-width:600px){
+  .nav{padding:0 14px;height:60px;}
+  .logo-mark{height:46px;padding:5px 9px;border-radius:10px;}
+  .logo-name-main{font-size:14px;}
+  .logo-name-sub{font-size:9px;}
+  .nav-cta{font-size:12px;padding:9px 13px;}
+  .urgency-bar{font-size:12px;padding:8px 14px;line-height:1.5;}
+
+  .hero{padding:40px 16px 36px;min-height:auto;}
+  .hero-sub{font-size:14px;margin-bottom:26px;}
+
+  .countdown-wrap{gap:8px;}
+  .cd-block{padding:12px 12px;min-width:60px;border-radius:11px;}
+  .cd-num{font-size:clamp(22px,7vw,30px);}
+  .cd-lbl{font-size:8px;}
+  .cd-colon{font-size:20px;margin-top:-8px;}
+
+  .btn-hero{font-size:15px;padding:16px 28px;border-radius:12px;}
+  .hero-proof{gap:10px 14px;}
+  .proof-item{font-size:11px;}
+
+  .stats-strip{padding:18px 14px;}
+  .stats-grid{flex-wrap:wrap;}
+  .stat-item{flex:1 1 45%;border-right:none;border-bottom:1px solid var(--border);padding:10px 8px;}
+  .stat-item:nth-child(odd){border-right:1px solid var(--border);}
+  .stat-item:last-child{border-bottom:none;}
+  .stat-item:nth-last-child(2):nth-child(odd){border-bottom:none;}
+
+  .what-section,.timeline-section,.pricing-section,
+  .testi-section,.faq-section,.final-section{padding:52px 16px;}
+  .what-grid{grid-template-columns:1fr;gap:12px;}
+  .what-card{padding:20px 16px;}
+  .subj-chip{font-size:12px;padding:9px 12px;}
+
+  .timeline-wrap{margin-top:28px;}
+  .tl-step{gap:14px;}
+  .tl-num{width:32px;height:32px;font-size:13px;}
+  .tl-step:not(:last-child)::after{left:15px;}
+  .tl-desc{font-size:12.5px;}
+
+  .price-card-border{padding:1.5px;}
+  .price-card{padding:26px 18px;border-radius:21px;}
+  .pc-amount{font-size:44px;}
+  .pc-feat{font-size:13px;}
+
+  .testi-grid{grid-template-columns:1fr;gap:12px;}
+
+  .faq-q{font-size:13px;padding:14px 16px;}
+  .faq-item.open .faq-a{padding:12px 16px 14px;}
+
+  .final-btns{flex-direction:column;align-items:stretch;gap:10px;}
+  .btn-final-white,.btn-final-outline{justify-content:center;}
+
+  footer{padding:18px 16px 82px;}
+  .wa-float{bottom:78px;right:14px;width:48px;height:48px;font-size:22px;}
+  .mobile-bar{display:flex;}
+}
+
+@media(max-width:380px){
+  .cd-block{padding:10px 8px;min-width:52px;}
+  .cd-num{font-size:22px;}
+  .cd-colon{font-size:18px;}
+  .hero h1{font-size:28px;}
+  .btn-hero{font-size:14px;padding:14px 20px;}
+  .nav-cta{display:none;}
+  .logo-name{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  🚨 NEET UG 2026 Reexam &nbsp;·&nbsp; <span>June 21, 2026</span> &nbsp;·&nbsp; Only <span id="days-left">30</span> days left
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo-row">
+    <img src="https://app.b2pteachers.com/logo.png" alt="B2P Teachers" class="logo-mark">
+    <div class="logo-name">
+      <span class="logo-name-main">B2P Teachers</span>
+      <span class="logo-name-sub">NEET Sprint 2026</span>
+    </div>
+  </div>
+  <a href="#enroll" class="nav-cta">Enroll ₹3,999 →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-grid"></div>
+  <div class="hero-glow-main"></div>
+  <div class="hero-glow-gold"></div>
+  <div class="hero-glow-blue"></div>
+
+  <div class="hero-inner">
+    <div class="exam-badge" data-anim>
+      <div class="badge-dot"></div>
+      NEET UG 2026 Reexam · June 21
+    </div>
+
+    <h1 data-anim data-anim-delay="1">
+      <span class="line1">30 Days.</span><br>
+      <span class="red">One Shot.</span><br>
+      <span class="gold">Make It Count.</span>
+    </h1>
+
+    <p class="hero-sub" data-anim data-anim-delay="2">
+      The NEET reexam date is set. The syllabus hasn't changed. What changes is how you prepare in the next 30 days — and B2P's Sprint is built for exactly this moment.
+    </p>
+
+    <div class="countdown-wrap" data-anim data-anim-delay="3">
+      <div class="cd-block">
+        <span class="cd-num" id="cd-days">30</span>
+        <span class="cd-lbl">Days</span>
+      </div>
+      <span class="cd-colon">:</span>
+      <div class="cd-block">
+        <span class="cd-num" id="cd-hours">00</span>
+        <span class="cd-lbl">Hours</span>
+      </div>
+      <span class="cd-colon">:</span>
+      <div class="cd-block">
+        <span class="cd-num" id="cd-mins">00</span>
+        <span class="cd-lbl">Mins</span>
+      </div>
+      <span class="cd-colon">:</span>
+      <div class="cd-block">
+        <span class="cd-num" id="cd-secs">00</span>
+        <span class="cd-lbl">Secs</span>
+      </div>
+    </div>
+
+    <div class="hero-cta-wrap" data-anim data-anim-delay="4">
+      <a href="#enroll" class="btn-hero" id="hero-btn">
+        🔥 Enroll in NEET Sprint <span class="arr">→</span>
+      </a>
+      <p class="hero-price-tag">
+        Only <strong>₹3,999</strong> &nbsp;<s>₹7,999</s> &nbsp;· 30-day full access
+      </p>
+    </div>
+
+    <div class="hero-proof" data-anim data-anim-delay="5">
+      <div class="proof-item"><div class="pdot"></div>Physics · Chemistry · Biology</div>
+      <div class="proof-item"><div class="pdot"></div>Daily Live Sessions</div>
+      <div class="proof-item"><div class="pdot"></div>Mock Tests Every Week</div>
+      <div class="proof-item"><div class="pdot"></div>Tamil Medium</div>
+      <div class="proof-item"><div class="pdot"></div>Expert NEET Mentors</div>
+    </div>
+  </div>
+</section>
+<svg class="hero-wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 48" preserveAspectRatio="none">
+  <path fill="#070F25" d="M0,28 C480,60 960,0 1440,28 L1440,48 L0,48 Z"/>
+</svg>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stats-grid">
+    <div class="stat-item" data-anim data-anim-delay="1">
+      <span class="stat-num" data-count="87">0</span>
+      <span class="stat-lbl">Students Enrolled</span>
+    </div>
+    <div class="stat-item" data-anim data-anim-delay="2">
+      <span class="stat-num" data-count="30">0</span>
+      <span class="stat-lbl">Days to Exam</span>
+    </div>
+    <div class="stat-item" data-anim data-anim-delay="3">
+      <span class="stat-num" data-count="5">0</span>
+      <span class="stat-lbl">Full Mock Tests</span>
+    </div>
+    <div class="stat-item" data-anim data-anim-delay="4">
+      <span class="stat-num">5 AM</span>
+      <span class="stat-lbl">Daily Live Classes</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHAT YOU GET -->
+<section class="what-section">
+  <p class="s-eyebrow" data-anim>What's Inside</p>
+  <h2 class="s-title" data-anim data-anim-delay="1">Everything Your Child Needs<br>to Crack NEET in 30 Days</h2>
+  <p class="s-desc" data-anim data-anim-delay="2">Not a general course. A focused sprint — designed for the reexam, built around the exact syllabus, delivered daily.</p>
+
+  <div class="what-grid">
+    <div class="what-card" data-anim data-anim-delay="1">
+      <div class="what-icon-wrap">📺</div>
+      <p class="what-title">Daily Live Classes</p>
+      <p class="what-text">Morning live sessions covering high-weightage chapters. Real teacher, real interaction, real answers — every day at 5 AM.</p>
+    </div>
+    <div class="what-card" data-anim data-anim-delay="2">
+      <div class="what-icon-wrap">📝</div>
+      <p class="what-title">Weekly Full Mock Tests</p>
+      <p class="what-text">NEET-pattern mock tests every week. 180 questions. Timed. With full solution review and rank analysis.</p>
+    </div>
+    <div class="what-card" data-anim data-anim-delay="3">
+      <div class="what-icon-wrap">🎯</div>
+      <p class="what-title">High-Weightage Chapter Blitz</p>
+      <p class="what-text">We focus on chapters that appear most in NEET. Zero time wasted on low-yield topics.</p>
+    </div>
+    <div class="what-card" data-anim data-anim-delay="4">
+      <div class="what-icon-wrap">💬</div>
+      <p class="what-title">Daily Doubt Clearing</p>
+      <p class="what-text">WhatsApp group + live Q&A sessions daily. No doubt goes unanswered for more than 24 hours.</p>
+    </div>
+    <div class="what-card" data-anim data-anim-delay="5">
+      <div class="what-icon-wrap">🧠</div>
+      <p class="what-title">Mental Strength Sessions</p>
+      <p class="what-text">B2P's signature mindset sessions help students stay focused, calm, and confident under pressure.</p>
+    </div>
+    <div class="what-card" data-anim data-anim-delay="6">
+      <div class="what-icon-wrap">📊</div>
+      <p class="what-title">Parent Progress Report</p>
+      <p class="what-text">Weekly performance update shared with parents directly on WhatsApp. Full transparency, zero surprises.</p>
+    </div>
+  </div>
+
+  <p class="subj-label" data-anim>Subjects Covered</p>
+  <div class="subject-wrap" data-anim data-anim-delay="1">
+    <div class="subj-chip"><div class="dot"></div>Physics — Mechanics, Electrostatics, Optics, Modern Physics</div>
+    <div class="subj-chip"><div class="dot"></div>Chemistry — Organic, Inorganic, Physical Chemistry</div>
+    <div class="subj-chip"><div class="dot"></div>Biology — Botany, Zoology, Genetics, Ecology</div>
+    <div class="subj-chip"><div class="dot"></div>Previous Year Question Practice</div>
+    <div class="subj-chip"><div class="dot"></div>NEET 2026 Pattern Mock Tests</div>
+  </div>
+</section>
+
+<!-- 35-DAY PLAN -->
+<section class="timeline-section">
+  <p class="s-eyebrow" data-anim>The 30-Day Sprint Plan</p>
+  <h2 class="s-title" data-anim data-anim-delay="1">Week by Week. Chapter by Chapter.</h2>
+  <p class="s-desc" data-anim data-anim-delay="2">Every day has a purpose. Every session moves the needle closer to June 21.</p>
+
+  <div class="timeline-wrap">
+    <div class="tl-step">
+      <div class="tl-num">1</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 1 — May 17 to 23</span>
+        <p class="tl-title">Foundation Rapid Revision</p>
+        <p class="tl-desc">High-weightage Biology chapters (Genetics, Ecology, Human Physiology) + Physics fundamentals. Baseline mock test on Day 7 to identify weak areas.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">2</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 2 — May 24 to 30</span>
+        <p class="tl-title">Chemistry & Physics Deep Dive</p>
+        <p class="tl-desc">Organic Chemistry reactions, Electrostatics, Optics. PYQ practice daily. Chapter-level mini tests every evening.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">3</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 3 — May 31 to June 6</span>
+        <p class="tl-title">Mock Test Intensive</p>
+        <p class="tl-desc">Full NEET mock test every 2 days. Detailed solution analysis. Rank simulation. Focus on accuracy and time management strategies.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">4</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 4 — June 7 to 13</span>
+        <p class="tl-title">Weak Area Destruction</p>
+        <p class="tl-desc">Personalised weak chapter targeting based on mock test data. Doubt clearing marathons. Final formula sheets distributed.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">5</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 5 — June 14 to 21</span>
+        <p class="tl-title">Final Sprint + Exam Day Prep</p>
+        <p class="tl-desc">Final full mock June 15. Revision-only mode June 16–19. Mindset session + exam strategy June 20. Exam day: June 21. 🎯</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="enroll">
+  <p class="s-eyebrow" data-anim>Enroll Now</p>
+  <h2 class="s-title" data-anim data-anim-delay="1">One Price. Full 30-Day Access.</h2>
+  <p class="s-desc" data-anim data-anim-delay="2">No hidden fees. No modules. Everything included from Day 1 to exam day.</p>
+
+  <div class="price-card-wrap" data-anim data-anim-delay="3">
+    <div class="price-card-border">
+      <div class="price-card">
+        <span class="pc-chip">🔥 NEET Sprint 2026</span>
+        <p class="pc-name">30-Day Reexam Course</p>
+        <p class="pc-tagline">May 22 → June 21, 2026 · Full Access</p>
+        <div class="pc-price-wrap">
+          <span class="pc-currency">₹</span><span class="pc-amount">3,999</span>
+          <span class="pc-old">₹7,999 — 50% OFF Launch Price</span>
+        </div>
+        <span class="pc-save">🎉 You save ₹4,000 — Limited Period Only</span>
+        <div class="pc-urgency">
+          ⏰ Price increases after 100 enrollments. <span id="enroll-count">87</span> students already enrolled.
+        </div>
+        <hr class="pc-divider">
+        <ul class="pc-features">
+          <li class="pc-feat">30 days of daily live classes (Physics, Chemistry, Biology)</li>
+          <li class="pc-feat">5 full NEET-pattern mock tests with ranking</li>
+          <li class="pc-feat">Daily doubt clearing on WhatsApp</li>
+          <li class="pc-feat">High-weightage chapter focus — no time wasted</li>
+          <li class="pc-feat">Mental strength & exam confidence sessions</li>
+          <li class="pc-feat">Weekly parent progress report on WhatsApp</li>
+          <li class="pc-feat">Final revision materials & formula sheets</li>
+          <li class="pc-feat">Tamil Medium available</li>
+        </ul>
+        <a href="https://app.b2pteachers.com/register?course=neet-sprint" class="btn-enroll" target="_blank">
+          🔥 Enroll Now — ₹3,999 Only →
+        </a>
+        <p class="pc-note">🔒 Secure payment · Instant access · No refund after course start</p>
+      </div>
+    </div>
+
+    <a href="https://wa.me/919159865005?text=Hi B2P! I want to enroll in the NEET Sprint 2026 course at ₹3,999. Please share payment link." class="wa-pay" target="_blank">
+      <div class="wa-circle"><i class="fa-brands fa-whatsapp"></i></div>
+      <div>
+        <p class="wa-pay-title">Pay via WhatsApp</p>
+        <p class="wa-pay-sub">Message us and we'll send the payment link directly.</p>
+      </div>
+      <span class="wa-arr">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <p class="s-eyebrow" data-anim>Student Stories</p>
+  <h2 class="s-title" data-anim data-anim-delay="1">Parents Who Trust B2P</h2>
+  <div class="testi-grid">
+    <div class="testi-card" data-anim data-anim-delay="1">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"My daughter was completely broken after the result. B2P's team called us personally, explained the sprint plan, and gave her the confidence to try again. Within a week she was focused and studying by 5 AM."</p>
+      <div class="t-author">
+        <div class="t-avatar">KR</div>
+        <div><p class="t-name">Kavitha R.</p><p class="t-role">Mother of NEET aspirant, Coimbatore</p></div>
+      </div>
+    </div>
+    <div class="testi-card" data-anim data-anim-delay="2">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"The mock tests are exactly like the real exam. My son's score improved by 45 marks after just 2 weeks of mock test practice with full solution review. The Biology revision alone is worth the money."</p>
+      <div class="t-author">
+        <div class="t-avatar">SM</div>
+        <div><p class="t-name">Selvam M.</p><p class="t-role">Father of NEET aspirant, Madurai</p></div>
+      </div>
+    </div>
+    <div class="testi-card" data-anim data-anim-delay="3">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"Tamil medium classes are a game changer. My child finally understands Organic Chemistry without the language barrier. The doubt clearing WhatsApp group answers within 2 hours every time."</p>
+      <div class="t-author">
+        <div class="t-avatar">VP</div>
+        <div><p class="t-name">Vijayalakshmi P.</p><p class="t-role">Mother of NEET aspirant, Salem</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <p class="s-eyebrow" data-anim>FAQ</p>
+  <h2 class="s-title" data-anim data-anim-delay="1">Your Questions Answered</h2>
+  <div class="faq-wrap" data-anim data-anim-delay="2">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is this course only for students who wrote NEET before? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">This sprint is specifically designed for students writing NEET UG 2026 on June 21. Whether it's your first attempt or reexam, the course covers the full syllabus in a compressed, high-intensity format.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What time are the live classes held? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Daily live sessions start at 5:00 AM. This is B2P's signature approach — early morning discipline builds focus that carries through the full day of preparation.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is Tamil medium available? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Yes. All live sessions are conducted in Tamil to ensure every student understands concepts deeply without language barriers. Questions can also be asked in Tamil.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What if my child misses a live session? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">All live sessions are recorded and available within 2 hours of the live class ending. However, live attendance is strongly recommended for doubt clearing and interaction benefits.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How is payment made? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Click "Enroll Now" to go to the secure registration and payment page. You can also WhatsApp us at 91598 65005 and we'll send you a direct payment link instantly.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Will ₹3,999 price increase? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Yes. The ₹3,999 launch price is available for the first 100 enrollments only. After that, the price returns to ₹7,999. Enroll now to lock in the launch price.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-section">
+  <div class="final-orb"></div>
+  <div class="final-inner">
+    <h2 data-anim>June 21 Won't Wait.<br>Neither Should You.</h2>
+    <p data-anim data-anim-delay="1">30 days. One chance. The students who prepare smartly in these 30 days will walk into the exam hall with confidence. Don't let your child walk in underprepared.</p>
+    <div class="final-btns" data-anim data-anim-delay="2">
+      <a href="https://app.b2pteachers.com/register?course=neet-sprint" class="btn-final-white" target="_blank">
+        🔥 Enroll Now — ₹3,999
+      </a>
+      <a href="https://wa.me/919159865005?text=Hi B2P! I want to enroll in the NEET Sprint 2026 course." class="btn-final-outline" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p style="margin-bottom:6px;color:rgba(255,255,255,0.32);font-size:13px;">B2P Teachers — NEET Sprint 2026 · Tamil Nadu</p>
+  <p>📞 <a href="tel:+919159865005">91598 65005</a> &nbsp;|&nbsp; <a href="tel:+918807667199">88076 67199</a> &nbsp;|&nbsp; © 2025 B2P Teachers</p>
+</footer>
+
+<a href="https://wa.me/919159865005?text=Hi B2P! I want to enroll in the NEET Sprint 2026 course at ₹3,999." class="wa-float" target="_blank" title="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<div class="mobile-bar" id="mobile-bar">
+  <div class="mobile-bar-price">
+    <strong>₹3,999</strong>
+    <span>Full 30-day access</span>
+  </div>
+  <a href="#enroll" class="mobile-bar-btn">🔥 Enroll Now →</a>
+</div>
+
+<script>
+/* ════════════════════════════════
+   HERO PARTICLE CANVAS
+════════════════════════════════ */
+(function(){
+  const canvas = document.getElementById('hero-canvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, particles = [];
+  const COUNT = 55;
+
+  function resize(){
+    W = canvas.width = canvas.offsetWidth;
+    H = canvas.height = canvas.offsetHeight;
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  class Particle{
+    constructor(){this.reset();}
+    reset(){
+      this.x = Math.random()*W;
+      this.y = Math.random()*H;
+      this.r = Math.random()*1.5+0.4;
+      this.vx = (Math.random()-.5)*0.25;
+      this.vy = (Math.random()-.5)*0.25;
+      this.alpha = Math.random()*0.5+0.1;
+      this.da = (Math.random()-.5)*0.005;
+    }
+    update(){
+      this.x += this.vx; this.y += this.vy;
+      this.alpha += this.da;
+      if(this.alpha < 0.05 || this.alpha > 0.65) this.da = -this.da;
+      if(this.x < 0 || this.x > W || this.y < 0 || this.y > H) this.reset();
+    }
+    draw(){
+      ctx.beginPath();
+      ctx.arc(this.x,this.y,this.r,0,Math.PI*2);
+      ctx.fillStyle = `rgba(255,255,255,${this.alpha})`;
+      ctx.fill();
+    }
+  }
+
+  for(let i=0;i<COUNT;i++) particles.push(new Particle());
+
+  function drawConnections(){
+    for(let i=0;i<particles.length;i++){
+      for(let j=i+1;j<particles.length;j++){
+        const dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y;
+        const dist=Math.sqrt(dx*dx+dy*dy);
+        if(dist<110){
+          ctx.beginPath();
+          ctx.strokeStyle=`rgba(224,32,32,${0.12*(1-dist/110)})`;
+          ctx.lineWidth=0.6;
+          ctx.moveTo(particles[i].x,particles[i].y);
+          ctx.lineTo(particles[j].x,particles[j].y);
+          ctx.stroke();
+        }
+      }
+    }
+  }
+
+  function loop(){
+    ctx.clearRect(0,0,W,H);
+    particles.forEach(p=>{p.update();p.draw();});
+    drawConnections();
+    requestAnimationFrame(loop);
+  }
+  loop();
+})();
+
+/* ════════════════════════════════
+   SCROLL REVEAL
+════════════════════════════════ */
+(function(){
+  const els = document.querySelectorAll('[data-anim]');
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target); }
+    });
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(el=>obs.observe(el));
+
+  /* timeline steps get their own slide-in observer */
+  const steps = document.querySelectorAll('.tl-step');
+  const stepsObs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('visible'); stepsObs.unobserve(e.target); }
+    });
+  },{threshold:0.2,rootMargin:'0px 0px -30px 0px'});
+  steps.forEach((s,i)=>{
+    s.style.transitionDelay = `${i*0.1}s`;
+    stepsObs.observe(s);
+  });
+})();
+
+/* ════════════════════════════════
+   STATS COUNTER ANIMATION
+════════════════════════════════ */
+(function(){
+  const counters = document.querySelectorAll('[data-count]');
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el = e.target;
+      const target = +el.dataset.count;
+      const dur = 1200;
+      const step = target/dur*16;
+      let cur = 0;
+      const tick=()=>{
+        cur = Math.min(cur+step,target);
+        el.textContent = Math.floor(cur)+(target===87?'+':'');
+        if(cur < target) requestAnimationFrame(tick);
+      };
+      tick();
+      obs.unobserve(el);
+    });
+  },{threshold:0.5});
+  counters.forEach(c=>obs.observe(c));
+})();
+
+/* ════════════════════════════════
+   COUNTDOWN
+════════════════════════════════ */
+(function(){
+  const examDate = new Date('2026-06-21T00:00:00');
+  let prev={d:null,h:null,m:null,s:null};
+  function flip(id,val){
+    const el=document.getElementById(id);
+    if(!el||el.textContent===val) return;
+    el.classList.remove('flip');
+    void el.offsetWidth;
+    el.textContent=val;
+    el.classList.add('flip');
+  }
+  function tick(){
+    const now=new Date(), diff=examDate-now;
+    if(diff<=0){['cd-days','cd-hours','cd-mins','cd-secs'].forEach(id=>document.getElementById(id).textContent='00');return;}
+    const d=Math.floor(diff/86400000);
+    const h=Math.floor(diff%86400000/3600000);
+    const m=Math.floor(diff%3600000/60000);
+    const s=Math.floor(diff%60000/1000);
+    flip('cd-days',String(d).padStart(2,'0'));
+    flip('cd-hours',String(h).padStart(2,'0'));
+    flip('cd-mins',String(m).padStart(2,'0'));
+    flip('cd-secs',String(s).padStart(2,'0'));
+    const dl=document.getElementById('days-left');
+    if(dl) dl.textContent=d;
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* ════════════════════════════════
+   ENROLLMENT COUNTER
+════════════════════════════════ */
+(function(){
+  let count=87;
+  setInterval(()=>{
+    if(count<99&&Math.random()<0.4){
+      count++;
+      const el=document.getElementById('enroll-count');
+      if(el) el.textContent=count;
+    }
+  },45000);
+})();
+
+/* ════════════════════════════════
+   FAQ SMOOTH ACCORDION
+════════════════════════════════ */
+function toggleFaq(el){
+  const item=el.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
+
+/* ════════════════════════════════
+   BUTTON RIPPLE
+════════════════════════════════ */
+document.getElementById('hero-btn').addEventListener('click',function(e){
+  const btn=this, rect=btn.getBoundingClientRect();
+  const r=document.createElement('span');
+  const size=Math.max(rect.width,rect.height);
+  r.className='ripple';
+  r.style.cssText=`width:${size}px;height:${size}px;left:${e.clientX-rect.left-size/2}px;top:${e.clientY-rect.top-size/2}px;`;
+  btn.appendChild(r);
+  setTimeout(()=>r.remove(),500);
+});
+
+/* ════════════════════════════════
+   MOBILE BAR — HIDE ON PRICING
+════════════════════════════════ */
+(function(){
+  const bar=document.getElementById('mobile-bar');
+  const enroll=document.getElementById('enroll');
+  if(!bar||!enroll) return;
+  const obs=new IntersectionObserver(entries=>{
+    bar.classList.toggle('hidden',entries[0].isIntersecting);
+  },{threshold:0.1});
+  obs.observe(enroll);
+})();
+</script>
+</body>
+</html>
