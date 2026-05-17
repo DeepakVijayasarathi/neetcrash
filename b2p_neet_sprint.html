@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET UG 2026 Reexam Sprint — B2P Teachers | June 21 Deadline</title>
+<meta name="description" content="35 days. One shot. NEET UG 2026 Reexam is June 21. B2P Teachers' Sprint Course gives your child the best chance. Enroll now at ₹3,999.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:    #050E1F;
+  --navy2:   #0A1830;
+  --red:     #E02020;
+  --red2:    #C01818;
+  --orange:  #F07A1A;
+  --gold:    #F5C130;
+  --green:   #16A34A;
+  --green-bg:#DCFCE7;
+  --white:   #FFFFFF;
+  --cream:   #FDF9F4;
+  --gray:    #94A3B8;
+  --border:  rgba(255,255,255,0.08);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--navy);
+  color:var(--white);
+  overflow-x:hidden;
+}
+
+/* ── NAV ── */
+.nav{
+  position:sticky;top:0;z-index:200;
+  background:rgba(5,14,31,0.95);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  height:54px;padding:0 28px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.logo-row{display:flex;align-items:center;gap:10px;}
+.logo-mark{
+  background:var(--red);border-radius:7px;
+  width:32px;height:32px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Syne',sans-serif;font-weight:800;font-size:12px;color:white;
+}
+.logo-name{font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:white;}
+.nav-cta{
+  background:var(--red);color:white;border:none;
+  font-family:'Syne',sans-serif;font-weight:700;
+  font-size:13px;padding:8px 18px;border-radius:7px;
+  cursor:pointer;text-decoration:none;
+  transition:background .2s,transform .1s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--red2);transform:translateY(-1px);}
+
+/* ── URGENCY BAR ── */
+.urgency-bar{
+  background:var(--red);
+  text-align:center;padding:9px 20px;
+  font-family:'Syne',sans-serif;font-weight:700;font-size:13px;color:white;
+  letter-spacing:0.3px;
+}
+.urgency-bar span{color:var(--gold);font-size:15px;}
+
+/* ══════════════════
+   HERO
+══════════════════ */
+.hero{
+  background:var(--navy);
+  padding:64px 24px 56px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+/* grid bg */
+.hero::before{
+  content:'';
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size:48px 48px;
+  pointer-events:none;
+}
+.hero::after{
+  content:'';
+  position:absolute;
+  width:700px;height:700px;
+  background:radial-gradient(circle,rgba(224,32,32,0.12) 0%,transparent 65%);
+  top:-200px;left:50%;transform:translateX(-50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;max-width:780px;margin:0 auto;}
+
+/* EXAM DATE BADGE */
+.exam-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(224,32,32,0.15);
+  border:1px solid rgba(224,32,32,0.4);
+  color:#FCA5A5;
+  font-size:12px;font-weight:600;
+  padding:5px 16px;border-radius:20px;
+  letter-spacing:0.8px;text-transform:uppercase;
+  margin-bottom:24px;
+}
+.badge-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--red);
+  animation:blink 1.2s ease-in-out infinite;
+}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.2;}}
+
+.hero h1{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:clamp(30px,6vw,60px);
+  line-height:1.1;margin-bottom:20px;
+}
+.hero h1 .red{color:var(--red);}
+.hero h1 .gold{color:var(--gold);}
+
+.hero-sub{
+  font-size:clamp(15px,2vw,18px);
+  color:rgba(255,255,255,0.6);
+  max-width:520px;margin:0 auto 36px;
+  line-height:1.75;font-weight:300;
+}
+
+/* COUNTDOWN */
+.countdown-wrap{
+  display:inline-flex;gap:16px;
+  background:rgba(255,255,255,0.04);
+  border:1px solid var(--border);
+  border-radius:16px;padding:18px 28px;
+  margin-bottom:36px;flex-wrap:wrap;justify-content:center;
+}
+.cd-block{text-align:center;min-width:60px;}
+.cd-num{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:36px;color:var(--gold);display:block;
+  line-height:1;
+}
+.cd-lbl{font-size:10px;color:var(--gray);text-transform:uppercase;letter-spacing:1px;margin-top:4px;}
+.cd-sep{font-family:'Syne',sans-serif;font-weight:700;font-size:28px;color:var(--red);align-self:center;margin-top:-8px;}
+
+/* HERO CTA */
+.hero-cta-wrap{display:flex;flex-direction:column;align-items:center;gap:12px;}
+.btn-hero{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--red);color:white;border:none;
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:18px;padding:20px 52px;border-radius:14px;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 8px 40px rgba(224,32,32,0.45);
+  transition:all .2s;letter-spacing:0.3px;
+}
+.btn-hero:hover{background:var(--red2);transform:translateY(-3px);box-shadow:0 14px 50px rgba(224,32,32,0.55);}
+.btn-hero .arr{font-size:22px;}
+.hero-price-tag{
+  font-size:15px;color:rgba(255,255,255,0.5);
+}
+.hero-price-tag strong{color:var(--gold);font-family:'Syne',sans-serif;font-size:18px;}
+.hero-price-tag s{color:rgba(255,255,255,0.3);}
+
+/* HERO PROOF ROW */
+.hero-proof{
+  display:flex;justify-content:center;gap:32px;
+  flex-wrap:wrap;margin-top:36px;
+}
+.proof-item{
+  display:flex;align-items:center;gap:6px;
+  font-size:12px;color:rgba(255,255,255,0.45);
+}
+.pdot{width:5px;height:5px;border-radius:50%;background:var(--green);}
+
+/* HERO WAVE */
+.hero-wave{display:block;width:100%;line-height:0;}
+
+/* ══════════════════
+   WHAT YOU GET
+══════════════════ */
+.what-section{
+  background:var(--navy2);
+  padding:64px 24px;
+}
+.s-eyebrow{
+  text-align:center;
+  font-family:'Syne',sans-serif;font-weight:700;
+  font-size:11px;color:var(--red);
+  text-transform:uppercase;letter-spacing:2px;margin-bottom:10px;
+}
+.s-title{
+  text-align:center;
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:clamp(22px,4vw,36px);color:white;
+  line-height:1.2;margin-bottom:10px;
+}
+.s-desc{
+  text-align:center;font-size:15px;color:var(--gray);
+  max-width:500px;margin:0 auto 40px;line-height:1.7;
+}
+
+.what-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:16px;max-width:960px;margin:0 auto 40px;
+}
+.what-card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid var(--border);
+  border-radius:14px;padding:22px 20px;
+  transition:transform .2s,border-color .2s;
+}
+.what-card:hover{transform:translateY(-3px);border-color:rgba(224,32,32,0.3);}
+.what-icon{font-size:24px;margin-bottom:12px;}
+.what-title{
+  font-family:'Syne',sans-serif;font-weight:700;
+  font-size:15px;color:white;margin-bottom:6px;
+}
+.what-text{font-size:13px;color:var(--gray);line-height:1.6;}
+
+/* SUBJECT CHIPS */
+.subject-wrap{
+  max-width:680px;margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:center;
+}
+.subj-chip{
+  display:flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  border-radius:10px;padding:10px 16px;
+  font-size:13px;font-weight:600;color:white;
+}
+.subj-chip .dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex-shrink:0;}
+
+/* ══════════════════
+   TIMELINE / HOW IT WORKS
+══════════════════ */
+.timeline-section{
+  background:var(--navy);
+  padding:64px 24px;
+}
+.timeline-wrap{max-width:620px;margin:40px auto 0;}
+.tl-step{
+  display:flex;gap:18px;align-items:flex-start;
+  margin-bottom:28px;position:relative;
+}
+.tl-step:not(:last-child)::after{
+  content:'';
+  position:absolute;
+  left:17px;top:38px;
+  width:2px;height:calc(100% + 4px);
+  background:linear-gradient(to bottom, rgba(224,32,32,0.4), rgba(224,32,32,0.05));
+}
+.tl-num{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--red);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:14px;color:white;flex-shrink:0;z-index:1;
+}
+.tl-body{}
+.tl-title{
+  font-family:'Syne',sans-serif;font-weight:700;
+  font-size:15px;color:white;margin-bottom:4px;
+}
+.tl-desc{font-size:13px;color:var(--gray);line-height:1.6;}
+.tl-week{
+  display:inline-block;font-size:11px;font-weight:600;
+  background:rgba(245,193,48,0.15);color:var(--gold);
+  padding:2px 10px;border-radius:6px;margin-bottom:6px;
+  letter-spacing:0.5px;text-transform:uppercase;
+}
+
+/* ══════════════════
+   PRICING
+══════════════════ */
+.pricing-section{
+  background:var(--navy2);
+  padding:64px 24px;
+}
+.price-card-wrap{
+  max-width:440px;margin:40px auto 0;
+}
+.price-card{
+  background:white;border-radius:20px;
+  padding:36px 32px;
+  text-align:center;
+  box-shadow:0 20px 60px rgba(0,0,0,0.5);
+  position:relative;overflow:hidden;
+}
+.price-card::before{
+  content:'';
+  position:absolute;top:0;left:0;right:0;
+  height:5px;
+  background:linear-gradient(90deg,var(--red),var(--orange),var(--gold));
+}
+.pc-chip{
+  display:inline-block;
+  background:#FEF2F2;color:var(--red);
+  font-size:11px;font-weight:700;
+  padding:4px 14px;border-radius:20px;
+  text-transform:uppercase;letter-spacing:1px;
+  margin-bottom:14px;
+}
+.pc-name{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:22px;color:var(--navy);margin-bottom:4px;
+}
+.pc-tagline{font-size:13px;color:var(--gray);margin-bottom:24px;}
+.pc-price-wrap{margin-bottom:8px;}
+.pc-amount{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:52px;color:var(--red);line-height:1;
+}
+.pc-currency{font-size:24px;vertical-align:super;color:var(--red);}
+.pc-old{
+  font-size:16px;color:#CBD5E1;
+  text-decoration:line-through;display:block;margin-top:4px;
+}
+.pc-save{
+  display:inline-block;background:#DCFCE7;color:var(--green);
+  font-size:13px;font-weight:700;padding:4px 14px;
+  border-radius:8px;margin-bottom:24px;
+}
+.pc-divider{border:none;border-top:1px solid #E5E7EB;margin:20px 0;}
+.pc-features{list-style:none;text-align:left;margin-bottom:24px;}
+.pc-feat{
+  font-size:14px;color:#374151;
+  padding:7px 0;
+  display:flex;align-items:flex-start;gap:10px;
+  border-bottom:1px solid #F3F4F6;line-height:1.4;
+}
+.pc-feat:last-child{border-bottom:none;}
+.pc-feat::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0;margin-top:1px;}
+.pc-urgency{
+  background:#FEF2F2;border:1px solid #FECACA;
+  border-radius:9px;padding:10px 14px;
+  font-size:13px;color:var(--red);font-weight:600;
+  margin-bottom:20px;
+}
+.btn-enroll{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;padding:17px;
+  background:var(--red);color:white;border:none;
+  border-radius:11px;font-family:'Syne',sans-serif;
+  font-weight:800;font-size:16px;cursor:pointer;
+  text-decoration:none;text-transform:uppercase;letter-spacing:0.5px;
+  box-shadow:0 6px 24px rgba(224,32,32,0.4);
+  transition:all .2s;
+}
+.btn-enroll:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 10px 30px rgba(224,32,32,0.5);}
+.pc-note{font-size:12px;color:var(--gray);margin-top:10px;}
+
+/* WA pay link */
+.wa-pay{
+  max-width:440px;margin:14px auto 0;
+  display:flex;align-items:center;gap:12px;
+  background:rgba(37,211,102,0.08);
+  border:1px solid rgba(37,211,102,0.2);
+  border-radius:12px;padding:14px 18px;
+  text-decoration:none;transition:background .2s;
+}
+.wa-pay:hover{background:rgba(37,211,102,0.15);}
+.wa-circle{width:38px;height:38px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.wa-pay-title{font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:white;}
+.wa-pay-sub{font-size:12px;color:rgba(255,255,255,0.45);}
+.wa-arr{margin-left:auto;color:rgba(255,255,255,0.3);font-size:18px;}
+
+/* ══════════════════
+   TESTIMONIALS
+══════════════════ */
+.testi-section{
+  background:var(--navy);
+  padding:64px 24px;
+}
+.testi-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:16px;max-width:900px;margin:36px auto 0;
+}
+.testi-card{
+  background:rgba(255,255,255,0.04);
+  border:1px solid var(--border);
+  border-radius:14px;padding:22px 20px;
+}
+.t-stars{color:var(--gold);font-size:13px;margin-bottom:10px;}
+.t-text{font-size:13px;color:rgba(255,255,255,0.75);line-height:1.7;margin-bottom:14px;}
+.t-author{display:flex;align-items:center;gap:10px;}
+.t-avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--red);display:flex;align-items:center;justify-content:center;
+  font-family:'Syne',sans-serif;font-weight:800;font-size:12px;color:white;flex-shrink:0;
+}
+.t-name{font-family:'Syne',sans-serif;font-weight:700;font-size:13px;color:white;}
+.t-role{font-size:11px;color:var(--gray);}
+
+/* ══════════════════
+   FAQ
+══════════════════ */
+.faq-section{background:var(--navy2);padding:64px 24px;}
+.faq-wrap{max-width:660px;margin:36px auto 0;}
+.faq-item{
+  border:1px solid var(--border);
+  border-radius:10px;margin-bottom:8px;overflow:hidden;
+}
+.faq-q{
+  padding:15px 18px;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:'Syne',sans-serif;font-weight:700;
+  font-size:14px;color:white;
+  user-select:none;transition:background .15s;
+}
+.faq-q:hover{background:rgba(255,255,255,0.04);}
+.faq-arrow{transition:transform .2s;font-size:14px;flex-shrink:0;color:var(--gray);}
+.faq-item.open .faq-arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 18px 14px;font-size:13px;color:var(--gray);line-height:1.7;}
+.faq-item.open .faq-a{display:block;}
+
+/* ══════════════════
+   FINAL CTA
+══════════════════ */
+.final-section{
+  background:var(--red);
+  padding:64px 24px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.final-section::before{
+  content:'';
+  position:absolute;
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(0,0,0,0.15) 0%,transparent 65%);
+  bottom:-200px;left:50%;transform:translateX(-50%);
+  pointer-events:none;
+}
+.final-section h2{
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:clamp(24px,5vw,44px);color:white;
+  margin-bottom:12px;line-height:1.2;
+}
+.final-section p{
+  font-size:16px;color:rgba(255,255,255,0.8);
+  max-width:460px;margin:0 auto 32px;line-height:1.7;
+}
+.final-btns{
+  display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+}
+.btn-final-white{
+  display:inline-flex;align-items:center;gap:8px;
+  background:white;color:var(--red);border:none;
+  font-family:'Syne',sans-serif;font-weight:800;
+  font-size:16px;padding:17px 38px;border-radius:11px;
+  cursor:pointer;text-decoration:none;
+  box-shadow:0 8px 28px rgba(0,0,0,0.25);
+  transition:all .2s;
+}
+.btn-final-white:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,0,0,0.3);}
+.btn-final-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:white;
+  border:2px solid rgba(255,255,255,0.4);
+  font-family:'Syne',sans-serif;font-weight:700;
+  font-size:15px;padding:16px 30px;border-radius:11px;
+  cursor:pointer;text-decoration:none;transition:all .2s;
+}
+.btn-final-outline:hover{background:rgba(255,255,255,0.1);}
+
+/* FOOTER */
+footer{
+  background:#030910;padding:20px 24px;text-align:center;
+}
+footer p{font-size:12px;color:rgba(255,255,255,0.25);}
+footer a{color:var(--orange);text-decoration:none;}
+
+/* WA FLOAT */
+.wa-float{
+  position:fixed;bottom:20px;right:20px;z-index:300;
+  width:52px;height:52px;background:#25D366;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  text-decoration:none;font-size:24px;
+  box-shadow:0 6px 20px rgba(37,211,102,0.5);
+  transition:transform .2s;
+}
+.wa-float:hover{transform:scale(1.1);}
+
+/* MOBILE */
+@media(max-width:600px){
+  .nav{padding:0 16px;}
+  .hero{padding:48px 18px 40px;}
+  .countdown-wrap{padding:14px 18px;gap:10px;}
+  .cd-num{font-size:28px;}
+  .btn-hero{font-size:15px;padding:16px 30px;}
+  .price-card{padding:26px 20px;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo-row">
+    <div class="logo-mark">B2P</div>
+    <span class="logo-name">B2P Teachers</span>
+  </div>
+  <a href="#enroll" class="nav-cta">Enroll Now — ₹3,999 →</a>
+</nav>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  🚨 NEET UG 2026 Reexam — <span>Sunday, June 21, 2026</span> &nbsp;|&nbsp; Only <span id="days-left">35</span> days left. Every hour counts.
+</div>
+
+<!-- ══════════════════════════════════
+   SECTION 1 — HERO
+══════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+
+    <div class="exam-badge">
+      <div class="badge-dot"></div>
+      NEET UG 2026 Reexam Announced · June 21
+    </div>
+
+    <h1>
+      35 Days.<br>
+      <span class="red">One Shot.</span><br>
+      <span class="gold">Make It Count.</span>
+    </h1>
+
+    <p class="hero-sub">The NEET reexam date is set. The syllabus hasn't changed. What changes is how you prepare in the next 35 days. B2P Teachers' NEET Sprint is built for exactly this moment.</p>
+
+    <!-- COUNTDOWN -->
+    <div class="countdown-wrap">
+      <div class="cd-block">
+        <span class="cd-num" id="cd-days">35</span>
+        <span class="cd-lbl">Days</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-block">
+        <span class="cd-num" id="cd-hours">00</span>
+        <span class="cd-lbl">Hours</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-block">
+        <span class="cd-num" id="cd-mins">00</span>
+        <span class="cd-lbl">Mins</span>
+      </div>
+      <span class="cd-sep">:</span>
+      <div class="cd-block">
+        <span class="cd-num" id="cd-secs">00</span>
+        <span class="cd-lbl">Secs</span>
+      </div>
+    </div>
+
+    <div class="hero-cta-wrap">
+      <a href="#enroll" class="btn-hero">
+        🔥 Enroll in NEET Sprint <span class="arr">→</span>
+      </a>
+      <p class="hero-price-tag">
+        Only <strong>₹3,999</strong> &nbsp;<s>₹7,999</s> &nbsp;· One-time · Full 35-day access
+      </p>
+    </div>
+
+    <div class="hero-proof">
+      <div class="proof-item"><div class="pdot"></div>Physics · Chemistry · Biology</div>
+      <div class="proof-item"><div class="pdot"></div>Daily Live Sessions</div>
+      <div class="proof-item"><div class="pdot"></div>Mock Tests Every Week</div>
+      <div class="proof-item"><div class="pdot"></div>Tamil Medium Available</div>
+      <div class="proof-item"><div class="pdot"></div>Expert NEET Mentors</div>
+    </div>
+
+  </div>
+</section>
+<svg class="hero-wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 48" preserveAspectRatio="none">
+  <path fill="#0A1830" d="M0,28 C480,60 960,0 1440,28 L1440,48 L0,48 Z"/>
+</svg>
+
+<!-- ══════════════════════════════════
+   SECTION 2 — WHAT YOU GET
+══════════════════════════════════ -->
+<section class="what-section">
+  <p class="s-eyebrow">What's Inside</p>
+  <h2 class="s-title">Everything Your Child Needs<br>to Crack NEET in 35 Days</h2>
+  <p class="s-desc">Not a general course. A focused sprint — designed for the reexam, built around the exact syllabus, delivered daily.</p>
+
+  <div class="what-grid">
+    <div class="what-card">
+      <div class="what-icon">📺</div>
+      <p class="what-title">Daily Live Classes</p>
+      <p class="what-text">Morning live sessions covering high-weightage chapters daily. No recorded content. Real teacher, real interaction, real answers.</p>
+    </div>
+    <div class="what-card">
+      <div class="what-icon">📝</div>
+      <p class="what-title">Weekly Full Mock Tests</p>
+      <p class="what-text">NEET-pattern mock tests every week. 180 questions. Timed. With full solution review and rank analysis.</p>
+    </div>
+    <div class="what-card">
+      <div class="what-icon">🎯</div>
+      <p class="what-title">High-Weightage Chapter Blitz</p>
+      <p class="what-text">We identify and focus on chapters that appear most in NEET. Zero time wasted on low-yield topics.</p>
+    </div>
+    <div class="what-card">
+      <div class="what-icon">💬</div>
+      <p class="what-title">Daily Doubt Clearing</p>
+      <p class="what-text">WhatsApp group + live Q&A sessions daily. No doubt goes unanswered for more than 24 hours.</p>
+    </div>
+    <div class="what-card">
+      <div class="what-icon">🧠</div>
+      <p class="what-title">Mental Strength Sessions</p>
+      <p class="what-text">Exam anxiety is real. B2P's signature mindset sessions help students stay focused, calm, and confident under pressure.</p>
+    </div>
+    <div class="what-card">
+      <div class="what-icon">📊</div>
+      <p class="what-title">Parent Progress Report</p>
+      <p class="what-text">Weekly performance update shared with parents directly on WhatsApp. Full transparency, zero surprises.</p>
+    </div>
+  </div>
+
+  <!-- SUBJECTS -->
+  <p style="text-align:center;font-family:'Syne',sans-serif;font-weight:700;font-size:13px;color:var(--gray);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:18px;">Subjects Covered</p>
+  <div class="subject-wrap">
+    <div class="subj-chip"><div class="dot"></div>Physics — Mechanics, Electrostatics, Optics, Modern Physics</div>
+    <div class="subj-chip"><div class="dot"></div>Chemistry — Organic, Inorganic, Physical Chemistry</div>
+    <div class="subj-chip"><div class="dot"></div>Biology — Botany, Zoology, Genetics, Ecology</div>
+    <div class="subj-chip"><div class="dot"></div>Previous Year Question Practice</div>
+    <div class="subj-chip"><div class="dot"></div>NEET 2026 Pattern Mock Tests</div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+   SECTION 3 — 35-DAY PLAN
+══════════════════════════════════ -->
+<section class="timeline-section">
+  <p class="s-eyebrow">The 35-Day Sprint Plan</p>
+  <h2 class="s-title">Week by Week. Chapter by Chapter.</h2>
+  <p class="s-desc">Every day has a purpose. Every session moves the needle closer to June 21.</p>
+
+  <div class="timeline-wrap">
+    <div class="tl-step">
+      <div class="tl-num">1</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 1 — May 17 to 23</span>
+        <p class="tl-title">Foundation Rapid Revision</p>
+        <p class="tl-desc">High-weightage Biology chapters (Genetics, Ecology, Human Physiology) + Physics fundamentals. Baseline mock test on Day 7 to identify weak areas.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">2</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 2 — May 24 to 30</span>
+        <p class="tl-title">Chemistry & Physics Deep Dive</p>
+        <p class="tl-desc">Organic Chemistry reactions, Electrostatics, Optics. PYQ (Previous Year Questions) practice daily. Chapter-level mini tests every evening.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">3</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 3 — May 31 to June 6</span>
+        <p class="tl-title">Mock Test Intensive</p>
+        <p class="tl-desc">Full NEET mock test every 2 days. Detailed solution analysis. Rank simulation. Focus on accuracy and time management strategies.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">4</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 4 — June 7 to 13</span>
+        <p class="tl-title">Weak Area Destruction</p>
+        <p class="tl-desc">Personalised weak chapter targeting based on mock test data. Doubt clearing marathons. Inorganic Chemistry quick revision. Final formula sheets distributed.</p>
+      </div>
+    </div>
+    <div class="tl-step">
+      <div class="tl-num">5</div>
+      <div class="tl-body">
+        <span class="tl-week">Week 5 — June 14 to 21</span>
+        <p class="tl-title">Final Sprint + Exam Day Prep</p>
+        <p class="tl-desc">Final full mock test June 15. Revision-only mode June 16–19. Mindset session + exam strategy June 20. Exam day: June 21. 🎯</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+   SECTION 4 — PRICING
+══════════════════════════════════ -->
+<section class="pricing-section" id="enroll">
+  <p class="s-eyebrow">Enroll Now</p>
+  <h2 class="s-title">One Price. Full 35-Day Access.</h2>
+  <p class="s-desc">No hidden fees. No modules. Everything included from Day 1 to exam day.</p>
+
+  <div class="price-card-wrap">
+    <div class="price-card">
+      <span class="pc-chip">🔥 NEET Sprint 2026</span>
+      <p class="pc-name">35-Day Reexam Course</p>
+      <p class="pc-tagline">May 17 → June 21, 2026 · Full Access</p>
+
+      <div class="pc-price-wrap">
+        <span class="pc-currency">₹</span><span class="pc-amount">3,999</span>
+        <span class="pc-old">₹7,999 — 50% OFF Launch Price</span>
+      </div>
+      <span class="pc-save">🎉 You save ₹4,000 — Limited Period Only</span>
+
+      <div class="pc-urgency">
+        ⏰ Price increases after 100 enrollments. <span id="enroll-count">87</span> students already enrolled.
+      </div>
+
+      <hr class="pc-divider">
+      <ul class="pc-features">
+        <li class="pc-feat">35 days of daily live classes (Physics, Chemistry, Biology)</li>
+        <li class="pc-feat">5 full NEET-pattern mock tests with ranking</li>
+        <li class="pc-feat">Daily doubt clearing on WhatsApp</li>
+        <li class="pc-feat">High-weightage chapter focus — no time wasted</li>
+        <li class="pc-feat">Mental strength & exam confidence sessions</li>
+        <li class="pc-feat">Weekly parent progress report on WhatsApp</li>
+        <li class="pc-feat">Final revision materials & formula sheets</li>
+        <li class="pc-feat">Tamil Medium available</li>
+      </ul>
+
+      <a href="https://app.b2pteachers.com/register?course=neet-sprint" class="btn-enroll" target="_blank">
+        🔥 Enroll Now — ₹3,999 Only →
+      </a>
+      <p class="pc-note">🔒 Secure payment · Instant access · No refund after course start</p>
+    </div>
+
+    <!-- WA PAY -->
+    <a href="https://wa.me/919159865005?text=Hi B2P! I want to enroll in the NEET Sprint 2026 course at ₹3,999. Please share payment link." class="wa-pay" target="_blank">
+      <div class="wa-circle">💬</div>
+      <div>
+        <p class="wa-pay-title">Pay via WhatsApp</p>
+        <p class="wa-pay-sub">Message us and we'll send the payment link directly.</p>
+      </div>
+      <span class="wa-arr">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+   SECTION 5 — TESTIMONIALS
+══════════════════════════════════ -->
+<section class="testi-section">
+  <p class="s-eyebrow">Student Stories</p>
+  <h2 class="s-title">Parents Who Trust B2P</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"My daughter was completely broken after the result. B2P's team called us personally, explained the sprint plan, and gave her the confidence to try again. Within a week she was focused and studying by 5 AM."</p>
+      <div class="t-author">
+        <div class="t-avatar">KR</div>
+        <div><p class="t-name">Kavitha R.</p><p class="t-role">Mother of NEET aspirant, Coimbatore</p></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"The mock tests are exactly like the real exam. My son's score improved by 45 marks after just 2 weeks of mock test practice with full solution review. The Biology revision alone is worth the money."</p>
+      <div class="t-author">
+        <div class="t-avatar">SM</div>
+        <div><p class="t-name">Selvam M.</p><p class="t-role">Father of NEET aspirant, Madurai</p></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-text">"Tamil medium classes are a game changer. My child finally understands Organic Chemistry concepts without the language barrier. The doubt clearing WhatsApp group answers within 2 hours every time."</p>
+      <div class="t-author">
+        <div class="t-avatar">VP</div>
+        <div><p class="t-name">Vijayalakshmi P.</p><p class="t-role">Mother of NEET aspirant, Salem</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+   FAQ
+══════════════════════════════════ -->
+<section class="faq-section">
+  <p class="s-eyebrow">FAQ</p>
+  <h2 class="s-title">Your Questions Answered</h2>
+  <div class="faq-wrap">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is this course only for students who wrote NEET before? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">This sprint is specifically designed for students writing NEET UG 2026 on June 21. Whether it's your first attempt or reexam, the course covers the full syllabus in a compressed, high-intensity format.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What time are the live classes held? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Daily live sessions start at 5:00 AM. This is B2P's signature approach — early morning discipline builds focus that carries through the full day of preparation.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is Tamil medium available? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Yes. All live sessions are conducted in Tamil to ensure every student understands concepts deeply without language barriers. Questions can also be asked in Tamil.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What if my child misses a live session? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">All live sessions are recorded and available within 2 hours of the live class ending. However, live attendance is strongly recommended for doubt clearing and interaction benefits.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How is payment made? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Click "Enroll Now" to go to the secure registration and payment page. You can also WhatsApp us at 91598 65005 and we'll send you a direct payment link instantly.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Will ₹3,999 price increase? <span class="faq-arrow">▾</span></div>
+      <div class="faq-a">Yes. The ₹3,999 launch price is available for the first 100 enrollments only. After that, the price returns to ₹7,999. Enroll now to lock in the launch price.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+   FINAL CTA
+══════════════════════════════════ -->
+<section class="final-section">
+  <h2>June 21 Won't Wait.<br>Neither Should You.</h2>
+  <p>35 days. One chance. The students who prepare smartly in these 35 days will walk into the exam hall with confidence. Don't let your child walk in underprepared.</p>
+  <div class="final-btns">
+    <a href="https://app.b2pteachers.com/register?course=neet-sprint" class="btn-final-white" target="_blank">
+      🔥 Enroll Now — ₹3,999
+    </a>
+    <a href="https://wa.me/919159865005?text=Hi B2P! I want to enroll in the NEET Sprint 2026 course." class="btn-final-outline" target="_blank">
+      💬 WhatsApp Us
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p style="margin-bottom:5px;color:rgba(255,255,255,0.4);font-size:13px;">B2P Teachers — NEET Sprint 2026 · Tamil Nadu</p>
+  <p>📞 <a href="tel:+919159865005">91598 65005</a> &nbsp;|&nbsp; <a href="tel:+918807667199">88076 67199</a> &nbsp;|&nbsp; © 2025 B2P Teachers</p>
+</footer>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/919159865005?text=Hi B2P! I want to enroll in the NEET Sprint 2026 course at ₹3,999." class="wa-float" target="_blank" title="WhatsApp">💬</a>
+
+<script>
+/* ── NEET EXAM COUNTDOWN ── */
+(function(){
+  const examDate = new Date('2026-06-21T00:00:00');
+  function tick(){
+    const now = new Date();
+    const diff = examDate - now;
+    if(diff <= 0){
+      document.getElementById('cd-days').textContent='00';
+      document.getElementById('cd-hours').textContent='00';
+      document.getElementById('cd-mins').textContent='00';
+      document.getElementById('cd-secs').textContent='00';
+      return;
+    }
+    const d = Math.floor(diff/86400000);
+    const h = Math.floor(diff%86400000/3600000);
+    const m = Math.floor(diff%3600000/60000);
+    const s = Math.floor(diff%60000/1000);
+    document.getElementById('cd-days').textContent  = String(d).padStart(2,'0');
+    document.getElementById('cd-hours').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-mins').textContent  = String(m).padStart(2,'0');
+    document.getElementById('cd-secs').textContent  = String(s).padStart(2,'0');
+    document.getElementById('days-left').textContent = d;
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* ── FAKE ENROLLMENT COUNTER ── */
+(function(){
+  let count = 87;
+  setInterval(()=>{
+    if(count < 99 && Math.random() < 0.4){
+      count++;
+      const el = document.getElementById('enroll-count');
+      if(el) el.textContent = count;
+    }
+  }, 45000);
+})();
+
+/* ── FAQ ── */
+function toggleFaq(el){ el.parentElement.classList.toggle('open'); }
+</script>
+</body>
+</html>
